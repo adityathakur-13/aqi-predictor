@@ -40,7 +40,7 @@ Python · pandas · scikit-learn · XGBoost · Streamlit · Matplotlib · Seabor
 ## How to Run
 
 ```bash
-git clone https://github.com/<your-username>/aqi-predictor.git
+git clone https://github.com/adityathakur-13/aqi-predictor.git
 cd aqi-predictor
 pip install streamlit numpy pandas matplotlib joblib xgboost scikit-learn
 streamlit run aqi_deploy.py
